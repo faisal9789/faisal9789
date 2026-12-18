@@ -1,16 +1,65 @@
-## Hi there 👋
+👋 Hi, I'm Faisal Rahman
 
-<!--
-**faisal9789/faisal9789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial Engineering Student | Generative AI Enthusiast | Prompt Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I'm an Industrial Engineering student at the University of Engineering and Technology (UET), Peshawar, Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Artificial Intelligence, engineering innovation, digital transformation, and creative problem-solving.
+
+👨‍💻 About Me
+
+- 🎓 BS Industrial Engineering | UET Peshawar (2023–2027)
+- 🤖 Generative AI Enthusiast
+- 🧠 AI Prompt Engineering & Prompt Optimization
+- 🚀 Exploring Agentic AI and AI-powered applications
+- 🎨 Graphic Design, Brand Identity & Video Editing
+- 📊 Project Management & Manufacturing Systems
+- 🤝 Former Media & Creative Head (June 2024 – July 2026)
+- 🌍 Pakistan
+
+🛠️ Skills & Expertise
+
+Artificial Intelligence
+
+- Generative AI
+- Prompt Engineering
+- Prompt Optimization
+- Agentic AI Concepts
+
+Creative & Digital
+
+- Graphic Design
+- Brand Identity
+- Video Editing
+- Digital Content Creation
+
+Engineering & Management
+
+- Industrial Engineering
+- Project Management
+- Manufacturing Systems
+- Leadership & Team Collaboration
+
+🎯 Current Focus
+
+- Exploring Agentic AI development.
+- Developing AI-powered educational solutions.
+- Learning application development.
+- Exploring engineering and manufacturing innovation.
+- Collaborating on Generative AI projects.
+
+🚀 Projects
+
+Coming Soon! Working towards building innovative projects in AI, Engineering, and Digital Technology.
+
+🤝 Connect With Me
+
+- GitHub: "@faisal9789" (https://github.com/faisal9789)
+- LinkedIn: Coming Soon
+- Portfolio: Coming Soon
+
+---
+
+Engineering Ideas. Empowering Innovation. Building the Future with AI.
+
+⭐ Thanks for visiting my profile!
