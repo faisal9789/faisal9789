@@ -55,7 +55,11 @@ Coming Soon! Working towards building innovative projects in AI, Engineering, an
 🤝 Connect With Me
 
 - GitHub: "@faisal9789" (https://github.com/faisal9789)
-- LinkedIn: Coming Soon
+- LinkedIn: https://www.linkedin.com/in/faisal-rahman-1a269744a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+
+
+Faisal Rahman
 - Portfolio: Coming Soon
 
 ---
